@@ -7,3 +7,9 @@ pillow
 python-multipart
 groq
 python-dotenv
+faiss-cpu
+
+# 🔥 add these for safety (VERY IMPORTANT)
+numpy
+scikit-learn
+scipy
